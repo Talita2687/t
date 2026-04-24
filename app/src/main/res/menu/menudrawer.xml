@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+   <group>
+
+   </group
+    <item
+        android:id="@+id/mInbox"
+        android:icon=""
+        android:title="Inbox"
+
+    <item
+        android:id="@+id/mFavorito"
+        android:icon=""
+        android:title="Favorito"
+
+    <item
+        android:id="@+id/mLixo"
+        android:icon=""
+        android:title="Lixo"
+
+    <item
+        android:id="@+id/mSair"
+        android:icon=""
+        android:title="Sair"/>
+
+    <group
+    <item
+        android:id="@+id/mamigos"
+        android:icon=""
+        android:title="Amigos"
+
+    <item
+        android:id="@+id/mvoluntario"
+        android:icon=""
+        android:title="Voluntario"
+
+    <item
+        android:id="@+id/mCasa"
+        android:icon=""
+        android:title="Casa"
+
+
+    <item
+        android:id="@+id/mStatus"
+        android:icon=""
+        android:title="Status"/>
+</menu>
+
